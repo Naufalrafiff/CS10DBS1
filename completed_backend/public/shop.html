@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Elite | PAMUSCLE</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/" class="brand">PAMUSCLE</a>
+    <ul class="nav-links">
+      <li><a href="/shop.html" class="active" style="border-bottom: 2px solid var(--neon-green); padding-bottom: 0.5rem;">Shop All</a></li>
+      <li><a href="#">Goals</a></li>
+      <li><a href="#">Stacks</a></li>
+      <li><a href="#">Science</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+    <div class="nav-icons">
+      <a href="/login.html" id="nav-user-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      </a>
+      <a href="#">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+      </a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 2rem;">
+      <div>
+        <h1 style="font-size: 3rem; margin-bottom: 0.5rem;">Shop Elite</h1>
+        <p style="color: var(--text-secondary);">Engineer your performance with science-backed formulas.</p>
+      </div>
+      <div style="display: flex; gap: 1rem;">
+        <input type="text" id="searchInput" class="form-control" placeholder="Search arsenal..." style="width: 250px;">
+        <select class="form-control" style="width: 150px;">
+          <option>Sort: Newest</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="shop-layout">
+      <aside class="filters">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 2rem;">
+          <span style="font-family: var(--font-heading); font-weight: 700; letter-spacing: 1px;">FILTERS</span>
+          <a href="#" style="font-size: 0.8rem; color: var(--text-secondary);">Clear All</a>
+        </div>
+
+        <div class="filter-section">
+          <h4>Category</h4>
+          <div class="checkbox-group"><input type="checkbox" id="cat-protein"><label for="cat-protein">Protein (12)</label></div>
+          <div class="checkbox-group"><input type="checkbox" id="cat-pre" checked><label for="cat-pre">Pre-Workout (8)</label></div>
+          <div class="checkbox-group"><input type="checkbox" id="cat-amino"><label for="cat-amino">Amino Acids (15)</label></div>
+          <div class="checkbox-group"><input type="checkbox" id="cat-vit"><label for="cat-vit">Vitamins (6)</label></div>
+        </div>
+
+        <div class="filter-section">
+          <h4>Goals</h4>
+          <div class="checkbox-group"><input type="checkbox" id="goal-bulk"><label for="goal-bulk">Bulking (9)</label></div>
+          <div class="checkbox-group"><input type="checkbox" id="goal-fat"><label for="goal-fat">Fat Loss (5)</label></div>
+          <div class="checkbox-group"><input type="checkbox" id="goal-rec"><label for="goal-rec">Recovery (11)</label></div>
+        </div>
+      </aside>
+
+      <main class="products-grid" id="products-grid">
+        <!-- Products will be dynamically loaded here by main.js -->
+        <p>Loading arsenal...</p>
+      </main>
+    </div>
+  </div>
+
+  <footer>
+    <div class="brand" style="font-size: 1.2rem;">PAMUSCLE</div>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+      <a href="#">Contact</a>
+    </div>
+    <div>&copy; 2024 PAMUSCLE PERFORMANCE. ENGINEERED FOR EXCELLENCE.</div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
